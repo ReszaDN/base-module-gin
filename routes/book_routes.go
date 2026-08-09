@@ -1,7 +1,8 @@
 package routes
 
 import (
-	"base-be/handler" // Sesuaikan path ke handler Anda
+	"base-module/handler"
+
 	"github.com/gin-gonic/gin"
 )
 

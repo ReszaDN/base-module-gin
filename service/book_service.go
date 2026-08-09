@@ -1,9 +1,9 @@
 package service
 
 import (
-	"base-be/dto"
-	"base-be/entity"
-	"base-be/repository" // Import interface repository
+	"base-module/dto"
+	"base-module/entity"
+	"base-module/repository" // Import interface repository
 	"errors"
 )
 

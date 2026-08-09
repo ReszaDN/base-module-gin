@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"strconv"
 
-	"base-be/dto"     // Kita akan buat file DTO ini nanti
-	"base-be/service" // Kita akan buat service ini nanti
+	"base-module/dto"
+	"base-module/service"
 
 	"github.com/gin-gonic/gin"
 	"github.com/go-playground/validator/v10"

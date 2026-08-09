@@ -1,7 +1,9 @@
 package routes
 
 import (
-	"base-be/handler" // Sesuaikan path ke handler Anda
+	"base-module/handler"
+	"base-module/middleware"
+
 	"github.com/gin-gonic/gin"
 )
 
@@ -21,6 +23,7 @@ func SetupRoutes(r *gin.Engine,
 
 	// --- Grup Rute API v1 ---
 	v1 := r.Group("/v1")
+	v1.Use(middleware.RequireAuth())
 	{
 		// Delegasikan pendaftaran rute buku ke fungsi spesifiknya
 		SetupBookRoutes(v1, bookHandler)

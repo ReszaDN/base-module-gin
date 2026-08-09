@@ -1,7 +1,8 @@
 package repository
 
 import (
-	"base-be/entity"
+	"base-module/entity"
+
 	"gorm.io/gorm"
 )
 
